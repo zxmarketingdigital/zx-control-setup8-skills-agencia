@@ -1,6 +1,6 @@
 # ZX Control — Setup 8: Agentes de Vendas e Captura de Leads (ZX Growth + ZX Lead Machine)
 
-Setup oficial da Semana 8 do ZX Control Scale. 6 skills da Agência IA (ZX Growth) + Lead Machine Lite (ZX Lead Machine) — agentes de vendas e captação de leads via diagnóstico empresarial — sem mensalidade, sem nuvem, sem depender de ninguém.
+Setup oficial da Semana 8 do ZX Control Scale. 6 skills da Agência IA (ZX Growth) + Lead Machine Lite (ZX Lead Machine) — agentes de vendas e captação de leads via diagnóstico empresarial — sem mensalidade, sem depender de ninguém.
 
 ## Pré-requisitos
 
