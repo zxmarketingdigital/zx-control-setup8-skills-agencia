@@ -560,7 +560,7 @@ body {
   <aside class="sidebar">
     <div class="card">
       <h3>Experimente uma skill</h3>
-      <p>Clique pra ver a skill rodando dentro do mockup do Claude Code — exatamente como você vai usar no seu Mac.</p>
+      <p>Clique pra ver a skill rodando dentro do mockup do Claude Code — exatamente como você vai usar no seu computador.</p>
       <div class="suggestions">
         <button data-cmd="/diagnostico-empreendedor">/diagnostico-empreendedor<span class="label">5 perguntas → seu perfil + plano 30d</span></button>
         <button data-cmd="/simulador-vendas">/simulador-vendas<span class="label">Treinar abordagem com cliente IA</span></button>
@@ -643,7 +643,7 @@ body {
 <section class="install">
   <div class="install-box">
     <h2>Instalação em 1 comando</h2>
-    <p>Pré-requisitos: macOS, Claude Code CLI, Python 3.10+. Não exige setup anterior.</p>
+    <p>Pré-requisitos: Claude Code CLI e Python 3.10+. A máquina de leads exige macOS; as 6 skills rodam também em Windows e Linux. Não exige setup anterior.</p>
     <div class="step">Passo 1 · Clone</div>
 <pre><span class="c"># clona o repo público</span>
 git clone https://github.com/zxmarketingdigital/zx-control-setup8-skills-agencia
@@ -1164,7 +1164,7 @@ $reset.addEventListener("click", () => {
    ============================================ */
 function bootstrap() {
   appendSystem("Sessão · " + now() + " · ~/agencia-ia");
-  trackTimeout(() => appendBubble("claude", "Olá! Eu sou o Claude da ZX LAB. Esse é um mockup de como as 6 skills do Setup 8 funcionam dentro do Claude Code no seu Mac.\n\nClica numa sugestão à direita pra ver uma skill rodando, ou digita o nome de um comando.", "Claude Code · setup-8"), 400);
+  trackTimeout(() => appendBubble("claude", "Olá! Eu sou o Claude da ZX LAB. Esse é um mockup de como as 6 skills do Setup 8 funcionam dentro do Claude Code no seu computador.\n\nClica numa sugestão à direita pra ver uma skill rodando, ou digita o nome de um comando.", "Claude Code · setup-8"), 400);
   trackTimeout(() => appendBubble("claude", "💡 Recomendo começar por /diagnostico-empreendedor — é a skill que vai te ajudar a entender qual área da agência IA combina com seu perfil.", "Claude Code · setup-8"), 1500);
 }
 
